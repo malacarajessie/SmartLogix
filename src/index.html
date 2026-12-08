@@ -3,30 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SmartLogix - Control Inteligente de Inventarios</title>
+    <title>SmartLogix - Gestión Inteligente de Inventarios</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f9;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        header p {
+            max-width: 700px;
+            margin: 0 auto 20px auto;
+            font-size: 1.1rem;
+            color: #e2e8f0;
+        }
+        .cta-invite {
+            font-weight: bold;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #0ea5e9;
+            color: #ffffff;
+            padding: 14px 32px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+            margin-bottom: 35px;
+        }
+        .btn-primary:hover {
+            background-color: #0284c7;
+        }
+        .banner-img {
+            display: block;
+            max-width: 850px;
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            margin: 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .about-section {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .about-section h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .benefit-card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid #0ea5e9;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .benefit-card h3 {
+            color: #0f172a;
+            margin-bottom: 10px;
+        }
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 35px 20px;
+        }
+        footer h2 {
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
 </head>
 <body>
+
     <header>
-        <h1>SmartLogix: Toma el control total de tu inventario en tiempo real</h1>
+        <h1>SmartLogix: Control Total de tu Inventario</h1>
         <p>Olvídate de las hojas de cálculo desactualizadas y los errores de conteo. SmartLogix es la plataforma en la nube que automatiza tus entradas, salidas y alertas de stock para que tu negocio nunca se detenga.</p>
-        <p><strong>¡Descubre cómo modernizar tu almacén y optimizar tus ventas hoy mismo!</strong></p>
-        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80" alt="Gestión de almacén e inventarios SmartLogix" width="100%" style="max-width: 800px; border-radius: 8px;">
+        <p class="cta-invite">¡Moderniza tu almacén y optimiza tus ventas hoy mismo!</p>
+        <a href="#contacto" class="btn-primary">Comienza ahora</a>
+        <img class="banner-img" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80" alt="Almacén moderno gestionado con SmartLogix">
     </header>
 
-    <main>
-        <section>
+    <div class="container">
+        <section class="about-section">
             <h2>¿Por qué utilizar SmartLogix en tu negocio?</h2>
-            <p>La falta de visibilidad sobre las existencias provoca ventas perdidas y exceso de mercancía estancada. SmartLogix conecta tu área de ventas con tu almacén de forma instantánea, brindándote datos precisos desde cualquier dispositivo.</p>
+            <p>La falta de visibilidad sobre las existencias provoca ventas perdidas y mercancía estancada. SmartLogix conecta tu área de ventas con tu almacén de forma instantánea, brindándote datos precisos y reportes en tiempo real desde cualquier dispositivo.</p>
         </section>
 
         <section>
-            <h2>Beneficios principales</h2>
-            <ul>
-                <li><strong>Alertas inteligentes de reabastecimiento:</strong> Recibe notificaciones automáticas antes de que tus productos estrella se agoten.</li>
-                <li><strong>Reducción de mermas y errores:</strong> Digitaliza el registro de mercancía y elimina las fallas de captura manual.</li>
-                <li><strong>Acceso multiplataforma 24/7:</strong> Consulta reportes financieros y existencias físicas desde tu computadora, tablet o celular en cualquier momento.</li>
-            </ul>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>🔔 Alertas Inteligentes</h3>
+                    <p>Recibe notificaciones automáticas de reabastecimiento antes de que tus productos estrella se agoten.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>📉 Reducción de Mermas</h3>
+                    <p>Digitaliza el registro de entradas y salidas, eliminando por completo las fallas de captura manual.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>☁️ Acceso Multiplataforma</h3>
+                    <p>Consulta el estado de tu inventario y reportes operativos desde tu computadora, tablet o celular las 24 horas.</p>
+                </div>
+            </div>
         </section>
-    </main>
+    </div>
+
+    <footer id="contacto">
+        <h2>Contacto y Soporte</h2>
+        <p>¿Listo para transformar la logística de tu empresa? Contáctanos para una demostración.</p>
+        <p><strong>Correo electrónico:</strong> contacto@smartlogix-demo.com</p>
+        <p><strong>Teléfono:</strong> +52 (618) 555-0192</p>
+        <p><strong>Ubicación:</strong> Av. Tecnológico #450, Durango, Dgo.</p>
+    </footer>
+
 </body>
 </html>
