@@ -1,0 +1,10 @@
+Nombre del proyecto: SmartLogix
+
+Problema: 
+Pérdidas económicas, mermas y tiempos muertos en pequeños y medianos comercios debido a registros de inventario manuales en hojas de cálculo, errores humanos en los conteos y falta de alertas oportunas de reabastecimiento.
+
+Objetivo: 
+Automatizar el control de entradas y salidas de mercancía en tiempo real para reducir los errores de inventario y optimizar la gestión logística.
+
+Descripción: 
+SmartLogix es una plataforma web y móvil multiplataforma diseñada para modernizar la administración de inventarios. Permite controlar el stock en tiempo real, recibir notificaciones automáticas antes de que un producto se agote y generar reportes claros de rendimiento operativo.
